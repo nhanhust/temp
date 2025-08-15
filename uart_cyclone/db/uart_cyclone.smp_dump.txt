@@ -1,0 +1,8 @@
+
+State Machine - |uart|state
+Name state.teminate state.stop_bit state.data_bit state.start_bit state.idle 
+state.idle 0 0 0 0 0 
+state.start_bit 0 0 0 1 1 
+state.data_bit 0 0 1 0 1 
+state.stop_bit 0 1 0 0 1 
+state.teminate 1 0 0 0 1 

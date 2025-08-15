@@ -1,0 +1,233 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\NHAN\Desktop\fpga\verilog_hdl\simulation\qsim
+vhadd
+Z1 Ig@OogzXBiZdWO8gG99EKQ2
+Z2 V4QbBIaXWfAD6=]cG@V2F71
+Z3 dC:\Users\NHAN\Desktop\fpga\verilog_hdl\simulation\qsim
+Z4 w1694576454
+Z5 8verilog_hdl.vo
+Z6 Fverilog_hdl.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 !s100 =Do8^kUGnhRa?GGoQbRcI0
+Z10 !s108 1694576457.330000
+Z11 !s107 verilog_hdl.vo|
+Z12 !s90 -work|work|verilog_hdl.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vhadd_vlg_check_tst
+Z13 IbU9Y47oWBi[[EP9zzcD@;3
+Z14 VOa1^iBJQTOI3g9Jm?Hf;A0
+R3
+Z15 w1694576453
+Z16 8Waveform.vwf.vt
+Z17 FWaveform.vwf.vt
+L0 59
+R7
+r1
+31
+Z18 !s108 1694576457.394000
+Z19 !s107 Waveform.vwf.vt|
+Z20 !s90 -work|work|Waveform.vwf.vt|
+R8
+Z21 !s100 iknO4zaonWXYi@:Tm>3IP3
+!i10b 1
+!s85 0
+!s101 -O0
+vhadd_vlg_sample_tst
+Z22 IAT4LPOzRkWHWd97Q1:FiV3
+Z23 VFzF92b]WMzm_lPMRCkUC[1
+R3
+R15
+R16
+R17
+L0 29
+R7
+r1
+31
+R18
+R19
+R20
+R8
+Z24 !s100 :^nAfaTheRmAcB>[HE@AO2
+!i10b 1
+!s85 0
+!s101 -O0
+vhadd_vlg_vec_tst
+Z25 IKE23JaCmOf>mzgGl=GzRZ0
+Z26 VEj]TJ9<9dhkn5i33:af2B1
+R3
+R15
+R16
+R17
+Z27 L0 181
+R7
+r1
+31
+R18
+R19
+R20
+R8
+Z28 !s100 d<_QT>;JfSGgn8b2J]O_U3
+!i10b 1
+!s85 0
+!s101 -O0
+vlab0
+Z29 !s100 YeYBAghF4]@oN75o33>?T1
+Z30 I?PNS@MG12zn270N[E07o^1
+Z31 V4W?GmYU_9aHc=Agz5a6c60
+R3
+Z32 w1694595918
+R5
+R6
+L0 31
+R7
+r1
+31
+R12
+R8
+Z33 !s108 1694595919.479000
+R11
+!i10b 1
+!s85 0
+!s101 -O0
+vlab0_vlg_check_tst
+Z34 IzA:7bOZZ=UbDN67o7N`j32
+Z35 VWG]GgX7c6RheJ`O9@noeo1
+R3
+R32
+R16
+R17
+L0 57
+R7
+r1
+31
+Z36 !s108 1694595919.542000
+R19
+R20
+R8
+Z37 !s100 K^:L8>E<iAGRO8FBLC5h53
+!i10b 1
+!s85 0
+!s101 -O0
+vlab0_vlg_sample_tst
+Z38 !s100 Mo4LnR@kXcKTX69VG?U2Q3
+Z39 ITYOAN?<__]ZMzA>e[S=HW1
+Z40 V>bLQo:bBBeJXkBLWo7e3m3
+R3
+R32
+R16
+R17
+L0 29
+R7
+r1
+31
+R36
+R19
+R20
+R8
+!i10b 1
+!s85 0
+!s101 -O0
+vlab0_vlg_vec_tst
+Z41 I1N8khS?4ZMnk>E^23^C583
+Z42 V@iUmQB_oI54R?i8kQ8<cU2
+R3
+R32
+R16
+R17
+Z43 L0 187
+R7
+r1
+31
+R36
+R19
+R20
+R8
+Z44 !s100 D?NOkAj4ETAI^`_EiaaOF2
+!i10b 1
+!s85 0
+!s101 -O0
+vtop_module
+Z45 !s100 IAF3:o3@1COzlJ6HihAR?2
+Z46 I]dF=l^TjW_c[?4@^Fk6D>0
+Z47 V[5W^3h1@h`MQP;Q0R]2:e2
+Z48 dD:\fpga\verilog_hdl\simulation\qsim
+Z49 w1696244487
+R5
+R6
+L0 31
+R7
+r1
+31
+R12
+R8
+!i10b 1
+!s85 0
+Z50 !s108 1696244488.580000
+R11
+!s101 -O0
+vtop_module_vlg_check_tst
+!i10b 1
+Z51 !s100 5FiRd:KC=>0ohLgVQzV3J2
+Z52 IUSDW<Q0oo@XObfOO<^bY82
+Z53 VWGiV7ZzKX`10FPzmOgm9g0
+R48
+R49
+Z54 8top_module.vwf.vt
+Z55 Ftop_module.vwf.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z56 !s108 1696244488.626000
+Z57 !s107 top_module.vwf.vt|
+Z58 !s90 -work|work|top_module.vwf.vt|
+!s101 -O0
+R8
+vtop_module_vlg_sample_tst
+!i10b 1
+Z59 !s100 goU?:2QzAIgE1NM>^K<6S0
+Z60 IGkWA^KD1EQE:<=CoD399X0
+Z61 VKD5@jd>QR_oMU^28P1beQ1
+R48
+R49
+R54
+R55
+L0 29
+R7
+r1
+!s85 0
+31
+R56
+R57
+R58
+!s101 -O0
+R8
+vtop_module_vlg_vec_tst
+!i10b 1
+Z62 !s100 XnDFNYc399V9hLIYl4B?_3
+Z63 I@m48@I:6:KkoNdOQfRPJf0
+Z64 V@X@`LbbZn]NJ=oUzV>iWb1
+R48
+R49
+R54
+R55
+Z65 L0 279
+R7
+r1
+!s85 0
+31
+R56
+R57
+R58
+!s101 -O0
+R8

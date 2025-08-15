@@ -1,0 +1,22 @@
+|baud_rate_generator
+rst => r_r[0].ACLR
+rst => r_r[1].ACLR
+rst => r_r[2].ACLR
+rst => r_r[3].ACLR
+rst => r_r[4].ACLR
+rst => r_r[5].ACLR
+rst => r_r[6].ACLR
+rst => r_r[7].ACLR
+rst => r_r[8].ACLR
+ckht => r_r[0].CLK
+ckht => r_r[1].CLK
+ckht => r_r[2].CLK
+ckht => r_r[3].CLK
+ckht => r_r[4].CLK
+ckht => r_r[5].CLK
+ckht => r_r[6].CLK
+ckht => r_r[7].CLK
+ckht => r_r[8].CLK
+tick << Equal0.DB_MAX_OUTPUT_PORT_TYPE
+
+

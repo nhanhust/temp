@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\fpga\uart_cyclone\simulation\qsim
+vbaud_rate_generator
+Z1 !s100 [HO^<D5NBWE3I;Fb0@5Q30
+Z2 IQk:UbLz0RlU_?N5UY4;5^2
+Z3 V?<QIdjE?X0FnAR5cAn9LJ1
+Z4 dD:\fpga\uart_cyclone\simulation\qsim
+Z5 w1696999994
+Z6 8uart_cyclone.vo
+Z7 Fuart_cyclone.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|uart_cyclone.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1696999995.590000
+Z12 !s107 uart_cyclone.vo|
+!s101 -O0
+vbaud_rate_generator_vlg_check_tst
+!i10b 1
+Z13 !s100 aX1AS0e6G6KlYOVdEl2OI1
+Z14 IWlLB;Ic7^VfX1HhaJH=d[1
+Z15 Vn6_X_h@n8631iIDW6fK[`2
+R4
+Z16 w1696999993
+Z17 8Waveform.vwf.vt
+Z18 FWaveform.vwf.vt
+L0 59
+R8
+r1
+!s85 0
+31
+Z19 !s108 1696999995.641000
+Z20 !s107 Waveform.vwf.vt|
+Z21 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R10
+vbaud_rate_generator_vlg_sample_tst
+!i10b 1
+Z22 !s100 ]?;ZQE1PbP1fO_zbnMz@31
+Z23 I7i^J31IbIM=@]Scd8VTT>1
+Z24 V@I32RBLX8R1[NE=z:;d0N3
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vbaud_rate_generator_vlg_vec_tst
+!i10b 1
+Z25 !s100 dFbOhldoGHP7;DngMQn??3
+Z26 ISiEQB45dO3fmTU4i8l:Bz2
+Z27 Vg:;Bd;E<2KF0<KfIImOz21
+R4
+R16
+R17
+R18
+Z28 L0 154
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
